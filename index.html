@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="JobFit AI analyzes resumes against job descriptions and returns ATS scores, match percentages, keyword gaps, and resume improvement suggestions."
+    />
+    <title>JobFit AI | AI Resume Analyzer SaaS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#/" aria-label="JobFit AI home">
+          <span class="brand-mark">JF</span>
+          <span>JobFit AI</span>
+        </a>
+        <button class="nav-toggle icon-button" id="navToggle" aria-label="Open navigation" title="Menu">
+          <span data-icon="menu"></span>
+        </button>
+        <nav class="topnav" id="topnav" aria-label="Primary navigation">
+          <a href="#/pricing">Pricing</a>
+          <a href="#/dashboard" data-auth-link>Dashboard</a>
+          <a href="#/admin" data-admin-link>Admin</a>
+          <a href="#/login" data-guest-link>Login</a>
+          <a class="button button-primary button-sm" href="#/register" data-guest-link>
+            <span data-icon="user-plus"></span>
+            Start free
+          </a>
+          <button class="button button-ghost button-sm" id="logoutButton" data-user-link>
+            <span data-icon="log-out"></span>
+            Logout
+          </button>
+        </nav>
+      </header>
+
+      <main id="app" tabindex="-1"></main>
+    </div>
+
+    <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+    <script src="app.js" defer></script>
+  </body>
+</html>

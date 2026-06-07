@@ -1,0 +1,12 @@
+{
+  "name": "jobfit-ai-resume-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dependency-free local SaaS prototype for an AI-powered resume analyzer.",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check app.js && node --check server.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
